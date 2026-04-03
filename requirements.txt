@@ -1,0 +1,12 @@
+numpy
+requests
+librosa
+matplotlib
+scikit-learn
+soundfile
+torch
+torchaudio
+transformers
+huggingface_hub
+pytest
+

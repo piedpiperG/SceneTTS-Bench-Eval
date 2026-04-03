@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scenetts-bench-eval"
+version = "0.1.0"
+description = "Open-source data preparation and evaluation toolkit for SceneTTS-Bench."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "SceneTTS-Bench Authors" }
+]
+dependencies = [
+  "numpy",
+  "requests",
+]
+
+[project.optional-dependencies]
+audio = [
+  "librosa",
+  "matplotlib",
+  "scikit-learn",
+  "soundfile",
+  "torch",
+  "torchaudio",
+  "transformers",
+  "huggingface_hub",
+]
+dev = [
+  "pytest",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

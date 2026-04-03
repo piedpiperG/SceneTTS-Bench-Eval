@@ -1,0 +1,14 @@
+.worktrees/
+.env
+.env.*
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+data/
+output/
+examples/demo_audio/generated/
+examples/demo_input/downloads/
